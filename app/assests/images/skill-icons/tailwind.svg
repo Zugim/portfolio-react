@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:export-filename="react.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"><inkscape:page
+       x="0"
+       y="0"
+       width="48"
+       height="48"
+       id="page2"
+       margin="0"
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><g
+       id="g4"
+       transform="translate(41,49)"><path
+         d="M 0,0 H 24 V 24 H 0 Z"
+         fill="#ffffff"
+         opacity="0"
+         transform="rotate(180,12,12)"
+         id="path1" /><image
+         preserveAspectRatio="none"
+         inkscape:svg-dpi="96"
+         width="48"
+         height="28.875"
+         xlink:href="data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjE1NCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQiIHZpZXdCb3g9&#10;IjAgMCAyNTYgMTU0IiB3aWR0aD0iMjU2IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9z&#10;dmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj48bGluZWFyR3Jh&#10;ZGllbnQgaWQ9ImEiIHgxPSItMi43Nzc3NzglIiB4Mj0iMTAwJSIgeTE9IjMyJSIgeTI9IjY3LjU1&#10;NTU1NiUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyOThiZCIvPjxzdG9wIG9mZnNl&#10;dD0iMSIgc3RvcC1jb2xvcj0iIzBlZDdiNSIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggZD0ibTEy&#10;OCAwYy0zNC4xMzMzMzMzIDAtNTUuNDY2NjY2NyAxNy4wNjY2NjY3LTY0IDUxLjIgMTIuOC0xNy4w&#10;NjY2NjY3IDI3LjczMzMzMzMtMjMuNDY2NjY2NyA0NC44LTE5LjIgOS43Mzc0ODEgMi40MzQzNzA0&#10;IDE2LjY5NzM2MyA5LjQ5ODU0ODEgMjQuNDAxMDY3IDE3LjMxODQgMTIuNTQ5Njg5IDEyLjczODM3&#10;MDQgMjcuMDc0MzcgMjcuNDgxNiA1OC43OTg5MzMgMjcuNDgxNiAzNC4xMzMzMzMgMCA1NS40NjY2&#10;NjctMTcuMDY2NjY2NyA2NC01MS4yLTEyLjggMTcuMDY2NjY2Ny0yNy43MzMzMzMgMjMuNDY2NjY2&#10;Ny00NC44IDE5LjItOS43Mzc0ODEtMi40MzQzNzA0LTE2LjY5NzM2My05LjQ5ODU0ODEtMjQuNDAx&#10;MDY3LTE3LjMxODQtMTIuNTQ5Njg5LTEyLjczODM3MDQtMjcuMDc0MzctMjcuNDgxNi01OC43OTg5&#10;MzMtMjcuNDgxNnptLTY0IDc2LjhjLTM0LjEzMzMzMzMgMC01NS40NjY2NjY2NyAxNy4wNjY2NjY3&#10;LTY0IDUxLjIgMTIuOC0xNy4wNjY2NjcgMjcuNzMzMzMzMy0yMy40NjY2NjcgNDQuOC0xOS4yIDku&#10;NzM3NDgxNSAyLjQzNDM3IDE2LjY5NzM2MyA5LjQ5ODU0OCAyNC40MDEwNjY3IDE3LjMxODQgMTIu&#10;NTQ5Njg4OSAxMi43MzgzNyAyNy4wNzQzNzAzIDI3LjQ4MTYgNTguNzk4OTMzMyAyNy40ODE2IDM0&#10;LjEzMzMzMyAwIDU1LjQ2NjY2Ny0xNy4wNjY2NjcgNjQtNTEuMi0xMi44IDE3LjA2NjY2Ny0yNy43&#10;MzMzMzMgMjMuNDY2NjY3LTQ0LjggMTkuMi05LjczNzQ4MS0yLjQzNDM3LTE2LjY5NzM2My05LjQ5&#10;ODU0OC0yNC40MDEwNjctMTcuMzE4NC0xMi41NDk2ODktMTIuNzM4MzcwNC0yNy4wNzQzNy0yNy40&#10;ODE2LTU4Ljc5ODkzMy0yNy40ODE2eiIgZmlsbD0idXJsKCNhKSIvPjwvc3ZnPg==&#10;"
+         id="image1"
+         x="-41"
+         y="-39.4375" /></g></g></svg>

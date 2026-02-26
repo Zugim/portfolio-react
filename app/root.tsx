@@ -9,6 +9,7 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
+import { MainNav } from "./components/main-nav";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -33,7 +34,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        {children}
+        <main className="flex bg-background w-full h-dvh">
+          <MainNav />
+          <section className="flex-1 overflow-y-scroll">{children}</section>
+        </main>
         <ScrollRestoration />
         <Scripts />
       </body>

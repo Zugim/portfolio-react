@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:export-filename="node.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"><inkscape:page
+       x="0"
+       y="0"
+       width="48"
+       height="48"
+       id="page2"
+       margin="0"
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><g
+       id="g4"
+       transform="translate(41,49)"><path
+         d="M 0,0 H 24 V 24 H 0 Z"
+         fill="#ffffff"
+         opacity="0"
+         transform="rotate(180,12,12)"
+         id="path1" /><g
+         style="fill:none"
+         id="g5"
+         transform="matrix(0.11320754,0,0,0.11320754,-45.98113,-54.818866)"><path
+           d="m 281.44,397.667 h 156.88 c 5.006,0 9.798,-1.759 14.133,-4.24 4.336,-2.481 8.805,-5.596 11.307,-9.894 2.502,-4.297 4.242,-9.173 4.24,-14.134 -0.002,-4.962 -1.734,-9.836 -4.24,-14.131 l -106,-182.321 c -2.502,-4.297 -5.559,-7.413 -9.893,-9.894 -4.335,-2.48 -10.542,-4.24 -15.547,-4.24 -5.005,0 -9.799,1.76 -14.133,4.24 -4.335,2.481 -7.392,5.597 -9.894,9.894 l -26.853,46.64 -53.707,-90.457 c -2.504,-4.296 -5.557,-8.823 -9.893,-11.303 -4.336,-2.481 -9.127,-2.827 -14.133,-2.827 -5.006,0 -9.798,0.346 -14.134,2.827 -4.335,2.48 -8.802,7.007 -11.306,11.303 L 46.8267,355.268 c -2.5059,4.295 -2.8245,9.169 -2.8267,14.131 -0.0022,4.961 0.3246,9.836 2.8267,14.134 2.5021,4.297 6.9712,7.413 11.3066,9.894 4.3355,2.481 9.127,4.24 14.1334,4.24 H 171.2 c 39.201,0 67.734,-17.585 87.627,-50.88 L 306.88,263.4 332.32,219.587 410.053,352.44 H 306.88 Z M 169.787,352.44 H 100.533 L 203.707,174.36 256,263.4 221.361,323.784 c -13.21,21.603 -28.272,28.656 -51.574,28.656 z"
+           fill="#00dc82"
+           id="path1-9" /></g></g></g></svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:export-filename="flutter.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"><inkscape:page
+       x="0"
+       y="0"
+       width="48"
+       height="48"
+       id="page2"
+       margin="0"
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><path
+       d="M 47.094665,21.861285 26.137137,0.90533533 c -1.20606,-1.20711377 -3.163669,-1.20711377 -4.371308,0 l -4.351824,4.35182237 5.520489,5.5204893 c 1.282954,-0.433444 2.753925,-0.142726 3.776706,0.880055 1.027522,1.029101 1.316134,2.512713 0.872156,3.799879 l 5.320358,5.320358 c 1.287165,-0.443453 2.772356,-0.15642 3.800404,0.873208 1.436737,1.43621 1.436737,3.764064 0,5.20133 -1.437265,1.437265 -3.765119,1.437265 -5.20291,0 -1.080714,-1.081768 -1.347733,-2.669132 -0.800529,-4.000537 l -4.9617,-4.961699 -5.63e-4,13.057047 c 0.350231,0.173799 0.680976,0.405004 0.972746,0.695723 1.43674,1.436212 1.43674,3.764066 0,5.202384 -1.437264,1.436738 -3.766172,1.436738 -5.20133,0 -1.436738,-1.438318 -1.436738,-3.766172 0,-5.202384 0.354971,-0.354445 0.765768,-0.622517 1.203954,-0.802635 V 17.661669 C 22.2756,17.482603 21.86533,17.216111 21.509832,16.859033 20.421218,15.771999 20.159466,14.174628 20.717204,12.837956 L 15.27575,7.3954125 0.90573049,21.76438 c -1.20764065,1.208165 -1.20764065,3.165774 0,4.372888 L 21.863262,47.093744 c 1.206587,1.207114 3.163668,1.207114 4.371834,0 L 47.094665,26.234701 c 1.207113,-1.207641 1.207113,-3.166304 0,-4.373416"
+       fill="#de4c36"
+       id="path1"
+       style="stroke-width:0.1875" /></g></svg>

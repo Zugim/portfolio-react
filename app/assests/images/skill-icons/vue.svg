@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:export-filename="vitest.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"><inkscape:page
+       x="0"
+       y="0"
+       width="48"
+       height="48"
+       id="page2"
+       margin="0"
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><g
+       id="g4"
+       transform="translate(41,49)"><path
+         d="M 0,0 H 24 V 24 H 0 Z"
+         fill="#ffffff"
+         opacity="0"
+         transform="rotate(180,12,12)"
+         id="path1" /><g
+         id="g6"
+         transform="matrix(2.5945946,0,0,2.5945946,-41,-45.7)"><path
+           d="m 14.8,0 h 3.7 L 9.25,15.95625 0,0 H 7.07625 L 9.25,3.7 11.3775,0 Z"
+           fill="#41b883"
+           id="path1-3" /><path
+           d="M 0,0 9.25,15.95625 18.5,0 H 14.8 L 9.25,9.57375 3.65375,0 Z"
+           fill="#41b883"
+           id="path2" /><path
+           d="M 3.65375,0 9.25,9.62 14.8,0 H 11.3775 L 9.25,3.7 7.07625,0 Z"
+           fill="#35495e"
+           id="path3" /></g></g></g></svg>
